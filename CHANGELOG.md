@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.2]
+
+### Fixed
+
+- Fixed crash when registering a log channel when the ContentsquareCore dependency is 0.2.5 or
+  later.
+- Session data that has been on device for more than 7 days will be purged at startup.
+
+### Changed
+
+- The SDK now depends on ContentsquareCore 0.2.5.
+
 ## [0.10.1]
 
 ### Added
@@ -345,6 +357,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support for manual capture within WKWebView.
 - Support for platforms targeting Swift: macOS, watchOS, iOS, iPadOS, tvOS.
 
+[0.10.2]: https://github.com/heap/heap-swift-core-sdk/releases/tag/0.10.2
 [0.10.1]: https://github.com/heap/heap-swift-core-sdk/releases/tag/0.10.1
 [0.10.0]: https://github.com/heap/heap-swift-core-sdk/releases/tag/0.10.0
 [0.9.2]: https://github.com/heap/heap-swift-core-sdk/releases/tag/0.9.2

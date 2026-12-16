@@ -1,11 +1,11 @@
 Pod::Spec.new do |s|
     s.name = 'HeapSwiftCore'
-    s.version = '0.10.1'
+    s.version = '0.10.2'
     s.summary = 'The core Heap library used for apps on Apple platforms.'
     s.homepage = 'https://docs.contentsquare.com/ios'
     s.author = { 'Contentsquare' => 'contact@contentsquare.com' }
 
-    s.source = { :http => "https://github.com/heap/heap-swift-core-sdk/releases/download/#{s.version}/package.zip", :type => 'zip' }
+    s.source = { :http => "https://github.com/heap/heap-swift-core-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '0afc5cceb45154a1fa8aabf32b7d568318fe6669056c6090ef9c2bf5ae7a36d5' }
 
     s.license = { :type => 'COMMERCIAL', :text => <<-LICENSE
                     The Content Square iOS SDK License 1.0
@@ -32,7 +32,7 @@ Pod::Spec.new do |s|
     s.tvos.deployment_target = '13.0'
     s.cocoapods_version = '>= 1.7.0'
     
-    s.dependency 'ContentsquareCore', '~> 0.2.4'
+    s.dependency 'ContentsquareCore', '~> 0.2.5'
 
     s.vendored_frameworks = [ 'HeapSwiftCore.xcframework' ]
     s.swift_versions = ['5.0']

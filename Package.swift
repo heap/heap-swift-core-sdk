@@ -18,7 +18,7 @@ let package = Package(
         ]),
     ],
     dependencies: [
-        .package(url: "https://github.com/ContentSquare/apple-core-sdk.git", .upToNextMinor(from: "0.2.4")),
+        .package(url: "https://github.com/ContentSquare/apple-core-sdk.git", .upToNextMinor(from: "0.2.5")),
     ],
     targets: [
         .target(
@@ -30,8 +30,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HeapSwiftCore",
-            url: "https://github.com/heap/heap-swift-core-sdk/releases/download/0.10.1/package.zip",
-            checksum: "ee428be3c2ab8c26903b6f6b7e6c9bf250a184882779733e4853b1382eaddd14"
+            url: "https://github.com/heap/heap-swift-core-sdk/releases/download/0.10.2/package.zip",
+            checksum: "0afc5cceb45154a1fa8aabf32b7d568318fe6669056c6090ef9c2bf5ae7a36d5"
     )
     ],
     swiftLanguageVersions: [.v5]
